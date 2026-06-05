@@ -60,13 +60,13 @@ export default function FeedbackForm({ onAnalysisComplete }: Props) {
       <div className="flex items-center justify-between flex-wrap gap-3">
         <h2 className="text-lg font-semibold text-gray-900">Submit Weekly Feedback</h2>
         <div className="flex items-center gap-2">
-          <label className="text-sm text-gray-500 whitespace-nowrap">Week label</label>
+          <label className="text-sm text-gray-500 whitespace-nowrap">Period label</label>
           <input
             type="text"
             value={weekLabel}
             onChange={(e) => setWeekLabel(e.target.value)}
             className="text-sm border border-gray-300 rounded-lg px-3 py-1.5 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none w-52"
-            placeholder="Week of June 2"
+            placeholder="e.g. June Week 1, Sprint 42, May 2025"
           />
         </div>
       </div>

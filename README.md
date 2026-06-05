@@ -1,6 +1,6 @@
 # FeedbackPulse 📊
 
-A weekly PM tool that analyzes user feedback, stacks insights over time, and helps product managers prioritize what to build or fix next.
+A tool that analyzes user feedback, stacks insights over time, and helps product managers prioritize what to build or fix next. Works for any cadence — daily, weekly, monthly, or per sprint.
 
 > Built with Next.js, Tailwind, Groq (Llama 3.3), and Supabase. Free to run — no paid AI API required.
 
